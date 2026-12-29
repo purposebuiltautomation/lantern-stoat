@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" fill="none">
+  <defs>
+    <linearGradient id="ls-sky" x2="0" y2="1">
+      <stop stop-color="#123650"/>
+      <stop offset="1" stop-color="#43978e"/>
+    </linearGradient>
+    <linearGradient id="ls-vignette">
+      <stop stop-color="#102f38"/>
+      <stop offset="1" stop-color="#102f38" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ls-fur" x2=".85" y2=".3">
+      <stop stop-color="#fff0bc"/>
+      <stop offset=".3" stop-color="#fff9ea"/>
+      <stop offset=".85" stop-color="#e6eee6"/>
+      <stop offset="1" stop-color="#afcdc8"/>
+    </linearGradient>
+    <linearGradient id="ls-brass">
+      <stop stop-color="#b76427"/>
+      <stop offset=".35" stop-color="#ffe7a1"/>
+      <stop offset=".65" stop-color="#e69827"/>
+      <stop offset="1" stop-color="#8f441e"/>
+    </linearGradient>
+    <radialGradient id="ls-light">
+      <stop stop-color="#ffdc70" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#e69827" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ls-window">
+      <path d="M50 219V48Q50 11 87 11H418Q455 11 455 48V219Z"/>
+    </clipPath>
+  </defs>
+  <!-- Snow across the shop window. -->
+  <path fill="#102f38" d="M0 0H480V260H0Z"/>
+  <g clip-path="url(#ls-window)">
+    <path fill="url(#ls-sky)" d="M50 11H456V220H50Z"/>
+    <path fill="#ffe5a0" d="M131 34a23 23 0 1 0 26 34 22 22 0 0 1-26-34Z"/>
+    <g fill="#d9f6e7">
+      <path d="m184 35 2 7 6 2-6 2-2 7-2-7-6-2 6-2zm196 5 2 8 7 2-7 2-2 8-2-8-7-2 7-2zM95 81l1 5 5 1-5 1-1 5-1-5-5-1 5-1zm318-3 1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/>
+      <circle cx="94" cy="52" r="2.1"/><circle cx="161" cy="24" r="1.4"/>
+      <circle cx="173" cy="79" r="2.3"/><circle cx="116" cy="100" r="1.5"/>
+      <circle cx="215" cy="72" r="1.6"/><circle cx="318" cy="25" r="1.6"/>
+      <circle cx="353" cy="75" r="2"/><circle cx="409" cy="39" r="1.8"/>
+      <circle cx="444" cy="67" r="1.4"/><circle cx="367" cy="112" r="2.7"/>
+      <circle cx="188" cy="99" r="1.8"/><circle cx="340" cy="101" r="1.3"/>
+    </g>
+    <path fill="#85c6b5" opacity=".5" d="M50 126Q78 97 111 111L157 122Q196 92 243 111Q273 100 333 119Q392 80 455 103V220H50Z"/>
+    <path fill="#25666a" d="M50 131L89 106 154 144 190 123 263 153 363 119 385 128 422 101 460 119V220H50Z"/>
+    <path fill="#174452" d="M49 141 78 121 109 142V166H120V152L157 127 191 152V158L213 146V129H228V143L261 160 351 157 380 135 403 154V141L438 115 462 132V221H49Z"/>
+    <g stroke="#b2ddce" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path d="m50 141 28-20 31 21m10 11 38-26 35 25m210-11 36-26 24 17"/>
+    </g>
+    <path fill="#ffd379" d="M83 147H90V160H83ZM69 147H76V160H69ZM424 146H431V159H424ZM436 146H443V159H436Z"/>
+    <path fill="#10323e" d="M55 175Q133 152 205 178T464 163V222H55Z"/>
+    <path fill="#0f303b" d="M207 10H216V219H207ZM344 10H353V219H344ZM50 94H455V101H50Z"/>
+    <path stroke="#568684" stroke-width="2" d="M216 11V219M353 11V219M51 101H455"/>
+  </g>
+  <path d="M50 217V48Q50 11 87 11H418Q455 11 455 48V217" stroke="#467172" stroke-width="3"/>
+  <path fill="#183942" d="M22 218H480V259H22Z"/>
+  <path fill="#316066" d="M25 213H480V233H25Z"/>
+  <path fill="#62817d" d="M30 213H480V216H30Z"/>
+  <path fill="#09262f" d="M30 233H480V238H30Z"/>
+  <path fill="url(#ls-vignette)" d="M0 0H120V260H0Z"/>
+  <!-- The black-tipped tail curls back towards the window. -->
+  <path fill="url(#ls-fur)" d="M302 203C369 205 387 187 388 150C389 122 379 99 388 84C393 75 404 80 412 98C445 171 419 218 353 221L310 218Z"/>
+  <path fill="#071e2c" d="M386 133C386 110 376 95 373 82C370 68 382 61 395 73Q412 89 420 125L407 119L409 133L396 125L396 138Z"/>
+  <path d="M383 76Q396 80 405 103" stroke="#335561" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="277" cy="221" rx="133" ry="9" fill="#102f38" opacity=".7"/>
+  <!-- The night clerk. -->
+  <path fill="url(#ls-fur)" d="M214 211Q219 189 240 157L243 119L309 111Q309 141 347 168Q371 184 373 218Q300 225 214 211Z"/>
+  <path fill="#fff9ea" d="M255 139Q301 144 304 217L233 214Z"/>
+  <path fill="#952e2a" d="M304 139Q313 152 340 155L360 158L350 183Q313 177 292 154Z"/>
+  <path fill="#ed7740" d="M343 156L334 178L341 180L350 157Z"/>
+  <path fill="#d95734" d="M235 126Q274 132 309 116Q318 118 320 136Q294 158 240 147Q233 141 235 126Z"/>
+  <path d="M242 142Q289 149 314 131" stroke="#ff9f55" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(-7 264 93)">
+    <circle cx="229" cy="56" r="20" fill="#fff5d6"/>
+    <circle cx="229" cy="56" r="12" fill="#d89370"/>
+    <circle cx="304" cy="53" r="21" fill="#c3dbd5"/>
+    <circle cx="303" cy="53" r="13" fill="#ce886c"/>
+    <path fill="url(#ls-fur)" d="M213 87Q221 46 258 45Q300 40 317 79Q333 100 325 119L317 115L318 123Q284 139 236 131Q203 124 200 105L193 101Q196 93 213 87Z"/>
+    <path fill="#fffdf0" d="M204 105Q212 90 228 94Q243 98 254 96Q281 89 310 104L319 114Q305 128 270 133Q220 138 204 105Z"/>
+    <path fill="#ffcf9e" d="M218 99Q220 103 212 103T206 98Q215 96 218 99ZM279 101Q281 106 269 106Q259 106 261 100Q270 96 279 101Z"/>
+    <g fill="#0b2530">
+      <ellipse cx="222" cy="83" rx="6" ry="8"/>
+      <ellipse cx="269" cy="84" rx="7" ry="9"/>
+      <path d="M230 99C230 94 247 94 247 99Q239 113 230 99Z"/>
+    </g>
+    <g fill="white"><circle cx="220" cy="80" r="2.1"/><circle cx="266" cy="81" r="2.4"/></g>
+    <g stroke="#1b353d" stroke-width="2.5" stroke-linecap="round">
+      <path d="M238 104V108Q243 116 251 109M238 108Q234 114 229 110"/>
+      <path d="M216 70Q220 67 225 68M264 67Q270 63 276 68"/>
+    </g>
+    <path stroke="#9caaa1" stroke-width="1.6" stroke-linecap="round" d="M261 109L289 105M261 114L288 119M216 109L192 105M216 114L196 119"/>
+  </g>
+  <!-- Fresh envelope under the stoat's paws. -->
+  <path fill="#e1ba7c" d="M185 173L293 165L297 219L190 225Z"/>
+  <path fill="#ffe3aa" d="M186 171L292 164L295 215L190 222Z"/>
+  <path stroke="#c18348" stroke-width="2" d="M188 222L239 183L295 215"/>
+  <path fill="#fff2c9" stroke="#ca985b" stroke-width="2" d="M186 171L239 200L292 164Z"/>
+  <path fill="#be4434" d="M249 197A10 10 0 1 1 229 198A10 10 0 1 1 249 197Z"/>
+  <path fill="url(#ls-fur)" d="M217 170C214 158 195 162 191 172C186 185 199 189 206 183Q210 185 214 178Q219 177 217 170ZM314 176C307 194 275 192 273 202C270 215 283 221 304 213Q322 206 331 187Z"/>
+  <path stroke="#96b4b4" stroke-linecap="round" stroke-width="2" d="M198 184L199 178M206 183L207 177M281 215L282 207M290 216L291 208M314 176Q307 190 292 192"/>
+  <!-- The pane aligns with the overdue light in admin.css. -->
+  <circle cx="144" cy="179" r="88" fill="url(#ls-light)"/>
+  <ellipse cx="144" cy="224" rx="48" ry="5" fill="#102f38"/>
+  <g stroke="#ffda8c" stroke-width="4">
+    <path d="M115 165C108 100 181 100 173 165"/>
+    <circle cx="144" cy="129" r="7"/>
+  </g>
+  <path fill="#492f26" d="M118 147H170L174 220H114Z"/>
+  <path fill="#b57435" d="M122 154H166L170 209H118Z"/>
+  <path fill="#ffcb6b" d="M131 155H157V210H131Z"/>
+  <path fill="#fff0b2" d="M145 164Q144 174 153 185Q157 200 144 201Q128 199 136 182Z"/>
+  <path fill="url(#ls-brass)" d="M136 134H152L158 143Q174 144 178 155H110Q114 145 130 143ZM119 156H126L121 209H113ZM162 156H169L175 209H167ZM113 209H175L181 221H107Z"/>
+  <path stroke="#632f23" stroke-width="3" d="M109 157H179M110 215H177M129 143H159"/>
+  <path stroke="#ffe5ac" stroke-width="3" stroke-linecap="round" d="M115 218H166M118 151H146"/>
+</svg>

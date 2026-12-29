@@ -1,0 +1,159 @@
+.wrap.lfg {
+	--ink: #102f38;
+	--teal: #11565a;
+	--muted: #47636a;
+	--line: #d6e4e4;
+	max-width: 1160px;
+	margin: 18px 24px 44px 4px;
+	color: var(--ink);
+	font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", sans-serif;
+	font-variant-numeric: tabular-nums;
+	overflow-wrap: anywhere;
+}
+.lfg [hidden] { display: none !important; }
+.lfg a { color: var(--teal); }
+.lfg :is(button, input, summary, a):focus-visible { outline: 3px solid #148be0; outline-offset: 3px; box-shadow: none; }
+.lfg :is(h1, h2, p) { margin: 0; padding: 0; color: inherit; line-height: 1.5; }
+.lfg p { font-size: 14px; }
+.lfg h2 { font-size: 21px; letter-spacing: -.55px; }
+.lfg .dashicons { width: 1em; height: 1em; font-size: 18px; flex: none; }
+.lfg-bar, .lfg-heading, .lfg-bar nav, .lfg-refresh, .lfg-source, .lfg-filters, .lfg-reference, .lfg-tag {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+}
+.lfg-bar, .lfg-heading { justify-content: space-between; flex-wrap: wrap; }
+.lfg-bar { margin-bottom: 19px; gap: 14px; }
+.lfg-bar h1 { font-size: 25px; line-height: 1.25; letter-spacing: -.85px; font-weight: 750; }
+.lfg-bar p { font-size: 13px; color: var(--muted); }
+.lfg-bar nav { gap: 3px; flex-wrap: wrap; }
+.lfg-bar nav a, .lfg-refresh { font-size: 14px; font-weight: 600; text-decoration: none; border-radius: 8px; padding: 9px 14px; }
+.lfg-bar nav a { color: #40576a; }
+.lfg-bar nav a[aria-current], .lfg-bar nav a:hover { background: #fff; color: var(--teal); box-shadow: 0 1px 3px #10375021; }
+.lfg-beacon {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) min(42%, 390px);
+	align-items: center;
+	background: var(--ink);
+	border-radius: 18px;
+	overflow: hidden;
+	color: #fff;
+}
+.lfg-message { padding: 26px 8px 26px 32px; }
+.lfg-window {
+	width: 100%;
+	aspect-ratio: 480 / 260;
+	background: url("beacon.svg") no-repeat center / contain;
+	position: relative;
+}
+/* The lamp sits at (144, 179) on the drawing's 480 × 260 canvas. */
+.lfg-window.lfg-lit::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: radial-gradient(circle at 30% 68.85%, #fffce0 0%, #ffdc70f7 4%, #ffae38aa 10%, #ff960036 19%, transparent 29%);
+	mix-blend-mode: screen;
+}
+.lfg-source { color: #afedda; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
+.lfg-source a { color: inherit; }
+.lfg-dot { width: 9px; height: 9px; background: #66e9be; border-radius: 50%; box-shadow: 0 0 0 4px #69ebc126; margin-inline: 4px; }
+.lfg-beacon h2 { font-size: clamp(27px, 2.85vw, 40px); font-weight: 700; line-height: 1.14; letter-spacing: -.04em; margin: 9px 0; }
+.lfg-beacon p { color: #e4f0ee; font-size: 15px; max-width: 56ch; }
+.lfg-panel { background: white; border: 1px solid var(--line); padding: 24px 28px; margin-top: 20px; border-radius: 16px; box-shadow: 0 3px 7px #10375006; }
+.lfg-panel p { color: var(--muted); margin-top: 15px; }
+.lfg-refresh { border: 1px solid #cbdcdf; gap: 6px; padding: 7px 12px; }
+.lfg-refresh:hover, .lfg-copy:hover { background: #e6f6f2; }
+.lfg-filters { margin: 14px 0 0; flex-wrap: wrap; gap: 2px 21px; }
+.lfg-filters button, .lfg-copy { appearance: none; cursor: pointer; background: transparent; border: 0; color: var(--muted); font: inherit; }
+.lfg-filters button { font-weight: 600; font-size: 14px; padding: 10px 1px 13px; border-bottom: 3px solid transparent; }
+.lfg-filters span { padding: 1px 7px; background: #eef2f4; border-radius: 7px; font-size: 12px; margin-inline-start: 3px; }
+.lfg-filters button[aria-pressed=true], .lfg-filters button:hover { color: var(--teal); border-color: var(--teal); }
+.lfg-filters [aria-pressed=true] span { background: #d5f6e9; }
+.lfg-quotes { margin: 0 -28px; width: calc(100% + 56px); border-collapse: collapse; text-align: start; color: var(--ink); font-size: 14px; }
+.lfg-quotes :is(th, td) { padding: 16px 9px; border-block: 1px solid var(--line); text-align: start; }
+.lfg-quotes th { color: var(--muted); background: #f5f8fa; font-size: 13px; padding-block: 10px; font-weight: 600; }
+.lfg-quotes tr > :first-child { padding-inline-start: 28px; width: 35%; }
+.lfg-quotes tr > :last-child { text-align: end; padding-inline-end: 28px; }
+.lfg-reference { gap: 3px; flex-wrap: wrap; }
+.lfg-reference summary { font-size: 14px; cursor: pointer; font-weight: 650; }
+.lfg-reference summary::marker { color: var(--teal); }
+.lfg-reference code { display: block; max-width: 24ch; padding: 5px; margin-top: 6px; font-size: 13px; user-select: all; }
+.lfg-mail-links { display: inline-flex; align-items: center; gap: 5px; margin-inline-start: 4px; flex-wrap: wrap; }
+.lfg-mail-link { font-size: 12px; font-weight: 600; text-decoration: none; padding: 3px 8px; border-radius: 6px; border: 1px solid #cbdcdf; background: #f5f8fa; color: var(--teal); line-height: 1.3; }
+.lfg-mail-link:hover { background: #e6f6f2; border-color: var(--teal); color: var(--ink); }
+.lfg-receipts .lfg-mail-links { display: flex; margin-inline-start: 0; margin-top: 5px; }
+.lfg-mobile-label, .lfg-feedback:empty { display: none; }
+.lfg-options .lfg-price { color: var(--ink); }
+.lfg-price strong { font-size: 32px; letter-spacing: -1px; margin-inline-end: 4px; }
+.lfg-privacy .dashicons { vertical-align: middle; margin-inline-end: 6px; }
+.lfg-copy { border-radius: 6px; padding: 6px; line-height: 1; }
+.lfg-quotes small { display: block; color: var(--muted); font-size: 13px; }
+.lfg-tag { width: fit-content; border-radius: 30px; color: #106351; background: #e0f6ed; font-weight: 600; white-space: nowrap; gap: 5px; padding: 5px 10px; font-size: 13px; }
+.lfg-tag .dashicons { font-size: 16px; }
+.lfg [data-status=waiting] .lfg-tag { background: #e3f0ff; color: #215894; }
+.lfg [data-status=overdue] .lfg-tag { background: #ffdfd7; color: #a22b1c; }
+.lfg [data-status=overdue] { background: #fff8f5; box-shadow: inset 4px 0 #ed694c; }
+.lfg [data-status=overdue] td strong { color: #b43521; }
+.lfg .button { line-height: 1.35; padding: 9px 15px; min-height: 39px; border: 1px solid var(--teal); border-radius: 8px; color: var(--teal); background: #fff; font-size: 14px; font-weight: 600; }
+.lfg .button-primary, .lfg-quotes .button, .lfg .button:hover { color: white; background: var(--teal); }
+.lfg-quotes .button:hover, .lfg .button-primary:hover { background: #004d49; }
+.lfg p.lfg-feedback:not(:empty) { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: white; border-radius: 9px; padding: 12px 18px; z-index: 100; }
+.lfg .lfg-tip { font-size: 13px; }
+.lfg .lfg-warning { padding: 14px 18px; background: #fff4d7; border-radius: 10px; margin: 0 0 14px; color: #704500; }
+.lfg-warning .dashicons { vertical-align: middle; margin-inline-end: 4px; }
+.lfg-options :is(p, label) { max-width: 72ch; }
+.lfg-options form, .lfg-options details { margin-top: 18px; }
+.lfg-options summary { cursor: pointer; font-weight: 600; }
+.lfg-options input[type=number] { margin-inline-start: 12px; padding: 5px 10px; width: 140px; }
+.lfg-options label { display: inline-block; color: var(--ink); }
+.lfg-options p.submit { margin: 12px 0 0; }
+.lfg-scroll { overflow: auto; margin: 14px 0 26px; }
+.lfg-scroll table { min-width: 720px; border-color: var(--line); }
+.lfg-scroll td { border-top: 1px solid var(--line); }
+.lfg-scroll code { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 1080px) {
+	.lfg-message { padding-inline-start: 24px; }
+	.lfg-quotes tr > :first-child { width: 29%; }
+}
+@media (max-width: 920px) {
+	.wrap.lfg { margin: 16px 10px; }
+	.lfg-panel { padding: 18px; }
+	.lfg-quotes, .lfg-quotes tbody { display: block; width: 100%; margin: 0; }
+	.lfg-quotes thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+	.lfg-quotes tr { display: grid; grid-template-columns: 1fr auto; align-items: center; margin-inline: -18px; padding: 15px 18px; border-block-start: 1px solid var(--line); gap: 16px 5px; }
+	.lfg-quotes tr td, .lfg-quotes tr td:first-child, .lfg-quotes tr td:last-child { padding: 0; width: auto; border: none; min-width: 0; }
+	.lfg-quotes tr td:nth-child(2) { justify-self: end; }
+	.lfg-mobile-label { display: inline; color: var(--muted); font-size: 12px; }
+	.lfg-reference summary { font-size: 13px; }
+	.lfg-quotes td strong { font-size: 15px; }
+	.lfg .button { white-space: normal; padding-inline: 10px; }
+}
+@media (max-width: 650px) {
+	.lfg-bar { gap: 10px; margin-bottom: 12px; }
+	.lfg-bar nav { justify-content: space-between; width: 100%; }
+	.lfg-bar nav a { font-size: 13px; padding: 8px 6px; }
+	.lfg-beacon { grid-template-columns: minmax(0, 1fr); }
+	.lfg-message { padding: 18px 16px 10px; }
+	.lfg-window { width: min(100%, 220px); justify-self: center; }
+	.lfg-beacon p { font-size: 14px; }
+	.lfg-panel { margin-top: 12px; }
+	.lfg h2:not(.lfg-beacon h2) { font-size: 18px; }
+	.lfg-filters { gap: 0 12px; }
+	.lfg-filters button { font-size: 13px; }
+	.lfg-filters span { padding: 1px 4px; margin: 0; }
+	.lfg-refresh { padding: 7px; font-size: 13px; }
+	.lfg-quotes small { font-size: 12px; }
+	.lfg-tag { font-size: 12px; padding: 5px 7px; }
+}
+
+@media (max-width: 375px) {
+	.lfg-filters { display: grid; grid-template-columns: 1fr 1fr; }
+	.lfg-filters button { padding: 7px 1px; }
+	.lfg-heading { gap: 5px; }
+	.lfg-heading .lfg-refresh { padding: 5px; }
+	.lfg-heading .dashicons { display: none; }
+	.lfg-quotes tr { grid-template-columns: 1fr; gap: 8px; }
+	.lfg-quotes tr td:nth-child(2) { justify-self: start; }
+	.lfg-quotes tr td:last-child { text-align: start; }
+	.lfg-quotes .button { width: 100%; }
+}
